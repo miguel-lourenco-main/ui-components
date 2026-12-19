@@ -2,7 +2,7 @@
 # Pin `ref` to match: `git ls-tree HEAD infra` (update both when bumping the submodule).
 include:
   - project: public-work4/infra
-    ref: a5dfc4f73a546f2f5bebe2299fcc7b322a96d9ec
+    ref: 38be06febf0b07f640bf131287215733308c4e8a
     file:
       - ci/templates/base.gitlab-ci.yml
       - ci/templates/jobs-quality.gitlab-ci.yml
